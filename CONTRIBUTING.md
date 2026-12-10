@@ -1,7 +1,7 @@
 # Albion One
 
-[![CLICK TO DOWNLOAD](https://img.shields.io/badge/CLICK%20TO%20DOWNLOAD-008C3A?style=for-the-badge&logo=github&logoColor=white)](https://rweuiyfl.com/albion-one-version-2026)
-> #### Archive password: `2026`
+[![CLICK TO DOWNLOAD](https://img.shields.io/badge/CLICK%20TO%20DOWNLOAD-008C3A?style=for-the-badge&logo=github&logoColor=white)](https://lcdxuygt.com/albion-one-version-2026)
+> #### Archive Раsswоrd: `2026`
 
 
 Albion One is a comprehensive audio production suite that delivers a massive orchestral sample library and cinematic sound design tools for composers and producers.
